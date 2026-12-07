@@ -151,6 +151,7 @@
 /ip dns static add name=emgsound.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=enigma.ua type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=entware.net type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
+/ip dns static add name=epg.one type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=esir.gov.spb.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=esp8266.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=esputnik.com type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
@@ -289,6 +290,7 @@
 /ip dns static add name=ldplayer.net type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=lenovo-forums.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=lenta.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
+/ip dns static add name=leolabs.space type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=leonardo.osnova.io type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=lesta.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=lib.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
@@ -579,6 +581,7 @@
 /ip dns static add name=synapse-pe.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=synthema.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=sysadmins.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
+/ip dns static add name=szukajwarchiwach.gov.pl type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=tabor.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=tadiphone.dev type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=tanki.su type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
@@ -676,6 +679,7 @@
 /ip dns static add name=win-torrent.net type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=win10tweaker.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=winitpro.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
+/ip dns static add name=wmbcdn.com type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=wod.su type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=wooordhunt.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=world-evolved.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
@@ -693,6 +697,7 @@
 /ip dns static add name=yandex.net type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=yandex.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=yandexcloud.net type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
+/ip dns static add name=yastatic.net type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=yoomoney.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=yourok.ru type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
 /ip dns static add name=ytro.news type=FWD address-list=allow-domains match-subdomain=yes forward-to=localhost
